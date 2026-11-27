@@ -1,4 +1,7 @@
-# Hi, I'm Chibunnam Anthony Agudosi 👋
+# Chibunnam Anthony Agudosi
+
+[![Microsoft Certified: Azure Administrator Associate](https://img.shields.io/badge/Azure-AZ--104%20Certified-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/en-us/users/damilolaakinbi/credentials/9fc53585f52d0f1e)
+[![Google Cloud Certified: Associate Cloud Engineer](https://img.shields.io/badge/GCP-Associate%20Cloud%20Engineer-4285F4?style=flat-square&logo=googlecloud)](https://www.credly.com/badges/ffd1b052-0e25-47ac-ac8b-eb8ba8b1b6a2)
 
 ### Cloud Infrastructure Engineer | Systems Administrator | Azure & AWS | DevOps
 
