@@ -1,4 +1,4 @@
-# Chibunnam Anthony Agudosi
+# Chibunnam Agudosi
 
 [![Microsoft Certified: Azure Administrator Associate](https://img.shields.io/badge/Azure-AZ--104%20Certified-0078D4?style=flat-square&logo=microsoftazure)](https://learn.microsoft.com/api/credentials/share/en-us/ChibunnamAgudosiTEKNOWLEDGEGLOBALL-4747/E20C4C3EF945EF5?sharingId=76DA19A574E7D126)
 [![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws)](https://www.credly.com/badges/c7ad2a5c-b6d9-49b5-a7d2-d1be9ec3b863/public_url)
